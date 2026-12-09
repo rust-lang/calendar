@@ -10,9 +10,9 @@ title = "Cargo Resolver and PubGrub Office Hours"
 description = """Office hours to discuss dependency resolution in general, Cargo's Resolvers, or the PubGrub project
 Propose topics at https://rust-lang.zulipchat.com/#narrow/stream/260232-t-cargo.2FPubGrub/topic/Office.20hours
 """
-location = "https://meet.jit.si/CargoOfficeHours"
+location = "https://meet.rustnl.org/CargoOfficeHours"
 created_on = "2024-01-09T19:08:15.06Z"
-last_modified_on = "2024-12-18T16:11:19.66Z"
+last_modified_on = "2026-12-12T21:42:12.36Z"
 start = { date = "2024-01-17T13:00:00.00", timezone = "America/New_York" }
 end = { date = "2024-01-17T15:00:00.00", timezone = "America/New_York" }
 status = "confirmed"
