@@ -9,9 +9,9 @@ uid = "1704823793158"
 title = "Cargo Team Weekly Meeting"
 description = """The Cargo team's weekly meeting.
 Notes: https://hackmd.io/@rust-cargo-team?q=meeting+notes"""
-location = "https://meet.jit.si/CargoTeamMeeting"
+location = "https://meet.rustnl.org/CargoTeamMeeting"
 created_on = "2024-01-09T18:14:00.94Z"
-last_modified_on = "2026-01-06T17:00:00.00Z"
+last_modified_on = "2026-12-12T21:46:32.03Z"
 start = { date = "2024-01-16T10:00:00.00", timezone = "America/New_York" }
 end = { date = "2024-01-16T11:00:00.00", timezone = "America/New_York" }
 status = "confirmed"
