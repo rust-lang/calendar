@@ -3,6 +3,8 @@ name: check calendars
 on:
   pull_request:
 
+permissions: {}
+
 jobs:
   generate:
     name: generate
