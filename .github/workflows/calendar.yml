@@ -14,6 +14,9 @@ jobs:
   generate:
     name: generate
     runs-on: ubuntu-22.04
+    permissions:
+      pages: write # Required by `actions/deploy-pages` to deploy to Pages.
+      id-token: write # Required by `actions/deploy-pages` to verify the deployment originates from an appropriate source.
     steps:
       - name: Checkout repository
         uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
