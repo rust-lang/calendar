@@ -23,7 +23,7 @@ jobs:
       - name: Generate calendars
         uses: rust-lang/calendar-generation@main
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3.0.0
+        uses: actions/upload-pages-artifact@0252fc4ba7626f0298f0cf00902a25c6afc77fa8 # v3.0.0
         with:
           path: 'result'
       - name: Deploy to GitHub Pages
