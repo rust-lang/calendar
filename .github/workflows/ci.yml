@@ -8,7 +8,9 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
-      - uses: dtolnay/rust-toolchain@stable
+      - run: rustup install ${TOOLCHAIN} --default
+        env:
+          TOOLCHAIN: stable
       - run: (cd xtask && cargo check --all-features)
       - run: (cd xtask && cargo test --release --all-features)
       # We intentionally do not suppress the output here so that the
@@ -23,7 +25,8 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          components: rustfmt
+      - run: rustup install ${TOOLCHAIN} -c ${COMPONENTS} --default
+        env:
+          TOOLCHAIN: stable
+          COMPONENTS: rustfmt
       - run: (cd xtask && cargo fmt --all -- --check)
