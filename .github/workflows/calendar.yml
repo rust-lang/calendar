@@ -13,21 +13,27 @@ concurrency:
 jobs:
   generate:
     name: generate
-    runs-on: ubuntu-22.04
-    permissions:
-      pages: write # Required by `actions/deploy-pages` to deploy to Pages.
-      id-token: write # Required by `actions/deploy-pages` to verify the deployment originates from an appropriate source.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout repository
-        uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Generate calendars
         uses: rust-lang/calendar-generation@main
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@0252fc4ba7626f0298f0cf00902a25c6afc77fa8 # v3.0.0
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: 'result'
+
+  deploy:
+    name: deploy
+    needs: generate
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write # Required by `actions/deploy-pages` to deploy to Pages.
+      id-token: write # Required by `actions/deploy-pages` to verify the deployment originates from an appropriate source.
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@d8af841ac341d06640cbe393899ae55e59e77c00 # v4.0.1
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
